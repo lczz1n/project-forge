@@ -1,0 +1,7 @@
+# Saída gerada pela skill (se você testar dentro deste repo)
+output/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,14 @@
+{
+  "skills": [
+    {
+      "name": "project-forge",
+      "version": "1",
+      "files": [
+        "project-forge/SKILL.md",
+        "project-forge/references/review-lenses.md",
+        "project-forge/references/spec-template.md",
+        "project-forge/references/question-bank.md"
+      ]
+    }
+  ]
+}
