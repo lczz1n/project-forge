@@ -83,22 +83,6 @@ Ou invoque direto:
 
 A skill vai usar a ferramenta de perguntas para cada decisão. Responda, aprove ou reprove — ela cuida do resto.
 
-## Publicando no GitHub
-
-```powershell
-git init
-git add .
-git commit -m "feat: project-forge skill"
-gh repo create project-forge --public --source=. --remote=origin --push
-```
-
-Se já tiver o repo criado, troque o último comando por:
-
-```powershell
-git remote add origin https://github.com/lczz1n/project-forge.git
-git push -u origin main
-```
-
 ## Personalizando
 
 - **Número de revisões:** edite a Fase 3 no `SKILL.md` (padrão: 6 + re-análise).
