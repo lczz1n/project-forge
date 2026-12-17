@@ -1,6 +1,6 @@
 ---
-name: Project Forge
-description: Forja projetos do zero — analisa a ideia, faz perguntas, roda 6 revisões críticas + re-análise, dá opiniões honestas, entrega rascunho (spec e código) e repete o refinamento até o usuário aprovar. Use ao iniciar, planejar ou melhorar um projeto.
+name: project-forge
+description: Cria projetos do zero com análise, perguntas, 6 revisões críticas, re-análise, opiniões honestas, rascunho (spec e código) e loop de aprovação até o usuário dizer "pronto".
 ---
 
 # Project Forge
